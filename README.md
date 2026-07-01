@@ -152,6 +152,6 @@ This project demonstrates how market sentiment can influence trader performance.
 
 B.Tech Computer Science with Artificial Intelligence
 
-Arya College of Engineering and IT
+Arya College of Engineering 
 
 Jaipur, Rajasthan
